@@ -106,7 +106,7 @@
 
 <p align="center">
   <img src="./assets/streak-stats.svg" alt="GitHub Streak" width="49%" />
-  <img src="https://github-readme-stats-8lew.vercel.app/api?username=tushaar-05&show_icons=true&bg_color=0C1117&title_color=ffffff&text_color=e0e0e0&icon_color=ffffff&border_color=0C1117&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=86400" alt="GitHub Stats" width="49%" />
+  <img src="./assets/github-stats.svg" alt="GitHub Stats" width="49%" />
 </p>
 
 ---

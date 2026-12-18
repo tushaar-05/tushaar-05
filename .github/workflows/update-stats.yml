@@ -27,6 +27,12 @@ jobs:
         env:
           GITHUB_USERNAME: ${{ github.repository_owner }}
 
+      - name: Update GitHub Stats
+        run: python3 scripts/generate_github_stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+
       - name: Update Activity Graph
         continue-on-error: true
         run: python3 scripts/generate_activity_graph.py
