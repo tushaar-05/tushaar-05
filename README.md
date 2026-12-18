@@ -26,6 +26,7 @@
 - Exploring AI-powered applications, scalable backend systems, and modern web architectures.
 - 2nd year B.Tech student actively contributing to open-source communities.
 
+<!-- 
 ---
 
 ## Featured Projects
@@ -38,7 +39,7 @@
 | **NST-SDC** | Student Development Club (SDC) website for community activities, initiatives, and resources | `React` `Vite` `JavaScript` `Tailwind` | [Live Demo](https://nst-sdc-coral.vercel.app) • [GitHub](https://github.com/tushaar-05/nst-sdc) |
 | **Miles4Smiles** | Non-profit initiative web platform for social impact, charity 5k run event. | `TypeScript` `React` `Next.js` | [Live Demo](https://milesforsmiles-flame.vercel.app) • [GitHub](https://github.com/tushaar-05/Miles4Smiles) |
 | **Smart Classroom Management** | Role-based system for managing classroom attendance, grading, equipment bookings & analytics | `Python` `SQLite` `CLI` | [GitHub](https://github.com/tushaar-05/Smart-Classroom-Management) |
-
+-->
 ---
 
 <!-- OSS-TRACKER:START -->
