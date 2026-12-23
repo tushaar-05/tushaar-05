@@ -50,12 +50,12 @@
   <img src="https://img.shields.io/static/v1?label=Merged&message=24&color=8957E5&labelColor=0D1117&style=flat&logo=git&logoColor=D2A8FF" height="26" alt="Merged PRs" />
   <img src="https://img.shields.io/static/v1?label=Open&message=17&color=238636&labelColor=0D1117&style=flat&logo=github&logoColor=3FB950" height="26" alt="Open PRs" />
   <img src="https://img.shields.io/static/v1?label=In%20Review&message=8&color=9E6A03&labelColor=0D1117&style=flat&logo=github&logoColor=F0883E" height="26" alt="In Review" />
-  <img src="https://img.shields.io/static/v1?label=Lines%20Contributed&message=%2B25.0k%20/%20-4.1k&color=1F6FEB&labelColor=0D1117&style=flat&logo=githubactions&logoColor=58A6FF" height="26" alt="Lines Contributed" />
+  <img src="https://img.shields.io/static/v1?label=Lines%20Contributed&message=%2B24.6k%20/%20-3.7k&color=1F6FEB&labelColor=0D1117&style=flat&logo=githubactions&logoColor=58A6FF" height="26" alt="Lines Contributed" />
 </p>
 
 | Repository | Open | Review Status | Merged | Total | Lines Contributed |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| [**CircuitVerse/cv-frontend-vue**](https://github.com/CircuitVerse/cv-frontend-vue) | [13](https://github.com/CircuitVerse/cv-frontend-vue/pulls?q=is%3Apr+author%3Atushaar-05+is%3Aopen) | • 1 awaiting review<br>• 4 changes requested<br>• 8 approved | [3](https://github.com/CircuitVerse/cv-frontend-vue/pulls?q=is%3Apr+author%3Atushaar-05+is%3Amerged) | **16** | `+1,282 / -1,216`<br><sub>(2,498 total)</sub> |
+| [**CircuitVerse/cv-frontend-vue**](https://github.com/CircuitVerse/cv-frontend-vue) | [13](https://github.com/CircuitVerse/cv-frontend-vue/pulls?q=is%3Apr+author%3Atushaar-05+is%3Aopen) | • 1 awaiting review<br>• 4 changes requested<br>• 8 approved | [3](https://github.com/CircuitVerse/cv-frontend-vue/pulls?q=is%3Apr+author%3Atushaar-05+is%3Amerged) | **16** | `+926 / -804`<br><sub>(1,730 total)</sub> |
 | [**accordproject/concerto**](https://github.com/accordproject/concerto) | [2](https://github.com/accordproject/concerto/pulls?q=is%3Apr+author%3Atushaar-05+is%3Aopen) | • 2 awaiting review | [4](https://github.com/accordproject/concerto/pulls?q=is%3Apr+author%3Atushaar-05+is%3Amerged) | **6** | `+1,242 / -142`<br><sub>(1,384 total)</sub> |
 | [**anveshap103-tomato/ISD_Major**](https://github.com/anveshap103-tomato/ISD_Major) | - | - | [6](https://github.com/anveshap103-tomato/ISD_Major/pulls?q=is%3Apr+author%3Atushaar-05+is%3Amerged) | **6** | `+19,305 / -1,517`<br><sub>(20,822 total)</sub> |
 | [**learningequality/kolibri**](https://github.com/learningequality/kolibri) | [1](https://github.com/learningequality/kolibri/pulls?q=is%3Apr+author%3Atushaar-05+is%3Aopen) | - | [4](https://github.com/learningequality/kolibri/pulls?q=is%3Apr+author%3Atushaar-05+is%3Amerged) | **5** | `+914 / -741`<br><sub>(1,655 total)</sub> |
