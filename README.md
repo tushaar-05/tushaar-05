@@ -46,11 +46,11 @@
 ## 🌐 Open Source Contributions
 
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=Total%20PRs&message=42&color=30363D&labelColor=0D1117&style=flat&logo=github&logoColor=C9D1D9" height="26" alt="Total PRs" />
+  <img src="https://img.shields.io/static/v1?label=Total%20PRs&message=43&color=30363D&labelColor=0D1117&style=flat&logo=github&logoColor=C9D1D9" height="26" alt="Total PRs" />
   <img src="https://img.shields.io/static/v1?label=Merged&message=25&color=8957E5&labelColor=0D1117&style=flat&logo=git&logoColor=D2A8FF" height="26" alt="Merged PRs" />
-  <img src="https://img.shields.io/static/v1?label=Open&message=17&color=238636&labelColor=0D1117&style=flat&logo=github&logoColor=3FB950" height="26" alt="Open PRs" />
-  <img src="https://img.shields.io/static/v1?label=In%20Review&message=8&color=9E6A03&labelColor=0D1117&style=flat&logo=github&logoColor=F0883E" height="26" alt="In Review" />
-  <img src="https://img.shields.io/static/v1?label=Lines%20Contributed&message=%2B37.0k%20/%20-4.1k&color=1F6FEB&labelColor=0D1117&style=flat&logo=githubactions&logoColor=58A6FF" height="26" alt="Lines Contributed" />
+  <img src="https://img.shields.io/static/v1?label=Open&message=18&color=238636&labelColor=0D1117&style=flat&logo=github&logoColor=3FB950" height="26" alt="Open PRs" />
+  <img src="https://img.shields.io/static/v1?label=In%20Review&message=9&color=9E6A03&labelColor=0D1117&style=flat&logo=github&logoColor=F0883E" height="26" alt="In Review" />
+  <img src="https://img.shields.io/static/v1?label=Lines%20Contributed&message=%2B37.1k%20/%20-4.1k&color=1F6FEB&labelColor=0D1117&style=flat&logo=githubactions&logoColor=58A6FF" height="26" alt="Lines Contributed" />
 </p>
 
 | Repository | Open | Review Status | Merged | Total | Lines Contributed |
@@ -62,6 +62,7 @@
 | [**json-schema-org/JSON-Schema-Test-Suite**](https://github.com/json-schema-org/JSON-Schema-Test-Suite) | - | - | [2](https://github.com/json-schema-org/JSON-Schema-Test-Suite/pulls?q=is%3Apr+author%3Atushaar-05+is%3Amerged) | **2** | `+165 / -0`<br><sub>(165 total)</sub> |
 | [**sugarlabs/musicblocks**](https://github.com/sugarlabs/musicblocks) | - | - | [2](https://github.com/sugarlabs/musicblocks/pulls?q=is%3Apr+author%3Atushaar-05+is%3Amerged) | **2** | `+51 / -16`<br><sub>(67 total)</sub> |
 | [**nst-sdc/nst--events**](https://github.com/nst-sdc/nst--events) | - | - | [2](https://github.com/nst-sdc/nst--events/pulls?q=is%3Apr+author%3Atushaar-05+is%3Amerged) | **2** | `+1,591 / -389`<br><sub>(1,980 total)</sub> |
+| [**nishantwrp/gsoc-organizations**](https://github.com/nishantwrp/gsoc-organizations) | [1](https://github.com/nishantwrp/gsoc-organizations/pulls?q=is%3Apr+author%3Atushaar-05+is%3Aopen) | • 1 awaiting review | - | **1** | `+39 / -0`<br><sub>(39 total)</sub> |
 | [**RocketChat/Rocket.Chat**](https://github.com/RocketChat/Rocket.Chat) | [1](https://github.com/RocketChat/Rocket.Chat/pulls?q=is%3Apr+author%3Atushaar-05+is%3Aopen) | • 1 awaiting review | - | **1** | `+426 / -119`<br><sub>(545 total)</sub> |
 | [**Parth-2257/campusly**](https://github.com/Parth-2257/campusly) | - | - | [1](https://github.com/Parth-2257/campusly/pulls?q=is%3Apr+author%3Atushaar-05+is%3Amerged) | **1** | `+12,039 / -2`<br><sub>(12,041 total)</sub> |
 | [**oppia/oppia**](https://github.com/oppia/oppia) | - | - | [1](https://github.com/oppia/oppia/pulls?q=is%3Apr+author%3Atushaar-05+is%3Amerged) | **1** | `+14 / -4`<br><sub>(18 total)</sub> |
